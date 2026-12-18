@@ -18,7 +18,7 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 app_name=nextcloud
-app_version=33.0.10-0
+app_version=33.0.12-0
 app_upgrade_from=32.0.13-0
 
 ucs_version=5.2
